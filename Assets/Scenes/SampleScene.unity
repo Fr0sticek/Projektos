@@ -549,6 +549,8 @@ PlayableDirector:
     value: {fileID: 1276474163}
   - key: {fileID: -4763755279558058080, guid: dfbfc2a0a6faf4706911551e1efaed50, type: 2}
     value: {fileID: 328339763}
+  - key: {fileID: 7998336867636697578, guid: dfbfc2a0a6faf4706911551e1efaed50, type: 2}
+    value: {fileID: 1395383208}
   m_ExposedReferences:
     m_References: []
 --- !u!4 &120314023
@@ -1528,7 +1530,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7c44d429e25e1462c9f8b18d279bd618, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Camera
-  mouseSensitivity: 0.1
+  mouseSensitivity: 1
   minVerticalAngle: -60
   maxVerticalAngle: 60
   playerBody: {fileID: 680056404}
@@ -2193,7 +2195,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Tatka: Dcero moje'
+  m_text: 
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -5126,8 +5128,98 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Unity.Timeline::UnityEngine.Timeline.SignalReceiver
   m_Events:
-    m_Signals: []
-    m_Events: []
+    m_Signals:
+    - {fileID: 11400000, guid: 0adc934d66b06433e93a2f802fbfdc91, type: 2}
+    - {fileID: 11400000, guid: fb67a8cd9f83140ee8c9b6a849f1f3f9, type: 2}
+    - {fileID: 11400000, guid: 36e5a181e750d4f89b15d794275c1618, type: 2}
+    - {fileID: 11400000, guid: ce9f747da905f443286ea146599b88ed, type: 2}
+    - {fileID: 11400000, guid: 60fa1540b071b4608b54d344ca64c6aa, type: 2}
+    - {fileID: 11400000, guid: 8ec45e6e6dad54a59901a9c93d86238f, type: 2}
+    m_Events:
+    - m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 1395383209}
+          m_TargetAssemblyTypeName: SubtitleManager, Assembly-CSharp
+          m_MethodName: Text1
+          m_Mode: 1
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+    - m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 1395383209}
+          m_TargetAssemblyTypeName: SubtitleManager, Assembly-CSharp
+          m_MethodName: Text2
+          m_Mode: 1
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+    - m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 1395383209}
+          m_TargetAssemblyTypeName: SubtitleManager, Assembly-CSharp
+          m_MethodName: Text3
+          m_Mode: 1
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+    - m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 1395383209}
+          m_TargetAssemblyTypeName: SubtitleManager, Assembly-CSharp
+          m_MethodName: Text4
+          m_Mode: 1
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+    - m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 1395383209}
+          m_TargetAssemblyTypeName: SubtitleManager, Assembly-CSharp
+          m_MethodName: Text5
+          m_Mode: 1
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+    - m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 1395383209}
+          m_TargetAssemblyTypeName: SubtitleManager, Assembly-CSharp
+          m_MethodName: Clear
+          m_Mode: 1
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
 --- !u!114 &1395383209
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5140,7 +5232,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 91120bdc5521747f08ece117b06f2a1e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SubtitleManager
-  subtitleText: {fileID: 547300512}
+  subtitle: {fileID: 547300512}
 --- !u!1 &1398236222 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1668997690450288253, guid: a93ad2010fbde4c90976ae25454efb54, type: 3}

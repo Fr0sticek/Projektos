@@ -3,15 +3,35 @@ using UnityEngine;
 
 public class SubtitleManager : MonoBehaviour
 {
-    public TMP_Text subtitleText;
+    public TextMeshProUGUI subtitle;
 
-    public void ShowSubtitle(string text)
+    public void Text1()
     {
-        subtitleText.text = text;
+        subtitle.text = "Taťka: Proč bereš ty klíče?";
     }
 
-    public void ClearSubtitle()
+    public void Text2()
     {
-        subtitleText.text = "";
+        subtitle.text = "Mamka: Kam si myslíš že jdeš?";
+    }
+
+    public void Text3()
+    {
+        subtitle.text = "Aoi: Pryč, jdu pryč.";
+    }
+
+    public void Text4()
+    {
+        subtitle.text = "Taťka: Na to ani nemysli.";
+    }
+
+    public void Text5()
+    {
+        subtitle.text = "Aoi: Pápá.";
+    }
+
+    public void Clear()
+    {
+        subtitle.text = "";
     }
 }
